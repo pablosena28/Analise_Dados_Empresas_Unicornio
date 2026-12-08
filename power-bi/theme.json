@@ -1,0 +1,14 @@
+{
+  "name": "Unicorn Market Intelligence",
+  "dataColors": [
+    "#6C5CE7",
+    "#00B894",
+    "#0984E3",
+    "#FDCB6E",
+    "#E17055",
+    "#636E72"
+  ],
+  "background": "#F8F9FC",
+  "foreground": "#202A44",
+  "tableAccent": "#6C5CE7"
+}
